@@ -170,21 +170,19 @@ page("lodges", "The Lodges", """
         <tr><td>Lodge of Round Table</td><td>9549</td><td>Cardiff</td><td>South Wales</td><td><a href="/cardiff-2026/">This site</a></td></tr>
         <tr><td>Astolat Lodge <span class="muted small">(founded 1942 with members drawn from Round Table)</span></td><td>5848</td><td>Weybourne House, Guildford</td><td>Surrey</td><td><a href="https://astolat.org/history/">Website</a></td></tr>
         <tr><td>Lodge of Harmony <span class="muted small">(founded 1951 at the request of Bristol&rsquo;s Round Tables)</span></td><td>7127</td><td>Freemasons&rsquo; Hall, Park Street, Bristol</td><td>Bristol</td><td><a href="https://www.bristolmasons.co.uk/lodges/#:~:text=The%20Lodge%20of%20Harmony">Province page</a></td></tr>
-        <tr><td>Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>7619</td><td>London</td><td>Metropolitan</td><td>&ndash;</td></tr>
+        <tr><td>Round Table Lodge</td><td>7619</td><td>London</td><td>Metropolitan</td><td>&ndash;</td></tr>
         <tr><td>Lodge of the Round Table</td><td>7762</td><td>Leicester</td><td>Leicestershire &amp; Rutland</td><td><a href="https://www.roundtable7762.org.uk/">Website</a></td></tr>
-        <tr><td>Lodge of the Round Table <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>7961</td><td>Northfield, Birmingham</td><td>Worcestershire</td><td>&ndash;</td></tr>
-        <tr><td>Round Table Lodge of Sussex <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>7965</td><td>Brighton</td><td>Sussex</td><td>&ndash;</td></tr>
+        <tr><td>Lodge of the Round Table</td><td>7961</td><td>Northfield, Birmingham</td><td>Worcestershire</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge of Essex</td><td>8217</td><td>Hutton</td><td>Essex</td><td><a href="https://essexfreemasons.org.uk/calendar/l8217-round-table-lodge-of-essex-4-1713139200">Province calendar</a></td></tr>
         <tr><td>Round Table Lodge of Lincolnshire</td><td>8240</td><td>Horncastle</td><td>Lincolnshire</td><td><a href="https://www.lincolnshirefreemasons.org/masonic-centres/">Province page</a></td></tr>
-        <tr><td>Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8273</td><td>Wednesbury</td><td>Staffordshire</td><td>&ndash;</td></tr>
+        <tr><td>Round Table Lodge</td><td>8273</td><td>Wednesbury</td><td>Staffordshire</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge of Middlesex</td><td>8301</td><td>Twickenham</td><td>Middlesex</td><td><a href="http://www.roundtablelodgeofmiddlesex.org.uk">Website</a></td></tr>
         <tr><td>North Staffordshire Round Table Lodge</td><td>8355</td><td>Stoke-on-Trent</td><td>Staffordshire</td><td><a href="https://www.nsrtl8355.co.uk/">Website</a></td></tr>
         <tr><td>Lodge of Round Table</td><td>8424</td><td>Drapers Hall, Coventry</td><td>Warwickshire</td><td><a href="https://warwickshirefreemasons.org.uk/useful-links/">Province links</a></td></tr>
-        <tr><td>Round Table Lodge of Norfolk <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8600</td><td>Norwich</td><td>Norfolk</td><td>&ndash;</td></tr>
+        <tr><td>Round Table Lodge of Norfolk</td><td>8600</td><td>Norwich</td><td>Norfolk</td><td>&ndash;</td></tr>
         <tr><td>Round Table of Notts Lodge <span class="muted small">(formerly Round Table Lodge of Nottinghamshire)</span></td><td>8604</td><td>Goldsmith Street, Nottingham</td><td>Nottinghamshire</td><td><a href="https://www.nottinghamshiremasons.co.uk/craft-lodges/round-table-of-notts-lodge">Province page</a></td></tr>
         <tr><td>Kentish Round Table Lodge</td><td>8685</td><td>Sevenoaks</td><td>West Kent</td><td><a href="https://kentishroundtablelodge.weebly.com/">Website</a></td></tr>
         <tr><td>Round Table Lodge of Derbyshire</td><td>8725</td><td>Dore, Sheffield</td><td>Derbyshire</td><td><a href="https://www.derbyshiremason.org/lodges/round-table-lodge-of-derbyshire-8725/">Province page</a></td></tr>
-        <tr><td>Normoss Round Table Lodge <span class="muted small">(Round Table Lodge No. 8111, founded 1966, merged into it in 2007)</span> <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8741</td><td>Poulton-le-Fylde</td><td>West Lancashire</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge of South Cheshire <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8787</td><td>Sandbach</td><td>Cheshire</td><td>&ndash;</td></tr>
         <tr><td>Table Fellowship Lodge</td><td>8989</td><td>Surbiton</td><td>Surrey</td><td><a href="https://tablefellowshiplodge.org.uk/">Website</a></td></tr>
         <tr><td>Gloucestershire Round Table Lodge</td><td>9017</td><td>Wotton-under-Edge</td><td>Gloucestershire</td><td><a href="https://www.glosmasons.org.uk/lodges/gloucestershire-round-table-lodge-no-9017/">Province page</a></td></tr>
@@ -193,20 +191,20 @@ page("lodges", "The Lodges", """
         <tr><td>The Shropshire Round Table Lodge</td><td>9104</td><td>Shropshire</td><td>Shropshire</td><td><a href="https://www.shropshiremasons.org.uk/craft-lodges/the-shropshire-round-table-lodge">Province page</a></td></tr>
         <tr><td>Lodge of Fellowship <span class="muted small">(founded 1984 by 29 past and present Round Tablers)</span></td><td>9123</td><td>Derby area</td><td>Derbyshire</td><td><a href="https://www.derbyshiremason.org/lodges/lodge-of-fellowship-9123/">Province page</a></td></tr>
         <tr><td>Round Table Lodge of Hertfordshire</td><td>9221</td><td>St Albans</td><td>Hertfordshire</td><td><a href="https://pglherts.org/province/lodges/round-table-lodge-of-hertfordshire/">Province page</a></td></tr>
-        <tr><td>Round Table Lodge of Suffolk <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>9276</td><td>Ipswich</td><td>Suffolk</td><td>&ndash;</td></tr>
-        <tr><td>West Essex Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>9310</td><td>Chingford</td><td>Essex</td><td>&ndash;</td></tr>
-        <tr><td>Lodge of King Arthur</td><td>9311</td><td><em>To confirm</em> (members in West Yorkshire)</td><td><em>To confirm</em></td><td>&ndash;</td></tr>
+        <tr><td>Round Table Lodge of Suffolk</td><td>9276</td><td>Ipswich</td><td>Suffolk</td><td>&ndash;</td></tr>
+        <tr><td>West Essex Round Table Lodge</td><td>9310</td><td>Chingford</td><td>Essex</td><td>&ndash;</td></tr>
+        <tr><td>Lodge of King Arthur</td><td>9311</td><td>Cunliffe Road, Ilkley</td><td>Yorkshire, West Riding</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge of Oxfordshire</td><td>9509</td><td>Oxfordshire</td><td>Oxfordshire</td><td><a href="https://roundtablelodgeoxon.com/">Website</a></td></tr>
         <tr><td>Louis Marchesi Lodge <span class="muted small">(named after Round Table&rsquo;s founder)</span></td><td>9558</td><td>Uffculme</td><td>Devonshire</td><td>&ndash;</td></tr>
-        <tr><td>North Essex Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>9578</td><td>Clacton-on-Sea</td><td>Essex</td><td>&ndash;</td></tr>
+        <tr><td>North Essex Round Table Lodge</td><td>9578</td><td>Clacton-on-Sea</td><td>Essex</td><td>&ndash;</td></tr>
         <tr><td>Ridings Tablers Lodge</td><td>9586</td><td>Beverley</td><td>Yorkshire North &amp; East Ridings</td><td><a href="https://justbeverley.co.uk/articles/ridings-tablers-lodge">Profile</a></td></tr>
         <tr><td>Round Table Thames Valley Lodge</td><td>9697</td><td>Henley-on-Thames</td><td>Oxfordshire</td><td><a href="https://henleyfreemasons.uk/round-table-thames-valley-lodge-no-9697/">Website</a></td></tr>
-        <tr><td>Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>9711</td><td>Nairobi, Kenya</td><td>District of East Africa</td><td>&ndash;</td></tr>
+        <tr><td>Round Table Lodge</td><td>9711</td><td>Nairobi, Kenya</td><td>District of East Africa</td><td>&ndash;</td></tr>
       </tbody>
     </table>
     </div>
     <p id="no-match" class="muted" hidden>No lodges match that search.</p>
-    <p class="muted small">&dagger; Found only in historical lodge records, so it may have closed or moved. Last checked November 2026.</p>
+    <p class="muted small">&dagger; Not found in current lodge records, so it may have closed, merged or changed its name. Last checked November 2026.</p>
   </div>
 </section>
 <script>
@@ -279,7 +277,7 @@ history_body = """
        "Bristol&rsquo;s Round Tables ask for a lodge of their own. Lodge of Harmony is established in 1951 and consecrated in January 1952, still meeting today at Freemasons&rsquo; Hall in Park Street.",
        "Lodge of Harmony No. 7127 &middot; Bristol"),
     ev("1958", "The Round Table name arrives",
-       "Round Table Lodge in London is warranted, the earliest lodge we have found that carries the Round Table name itself. The Lodge of the Round Table in Leicester follows in 1961, and in 1964 lodges are warranted at Northfield in Worcestershire and in Brighton.",
+       "Round Table Lodge in London is warranted, the earliest lodge we have found that carries the Round Table name itself. The Lodge of the Round Table in Leicester follows in 1961, and in 1964 lodges are warranted at Northfield in Worcestershire and in Brighton. (The Sussex lodge has since closed.)",
        "Round Table Lodge No. 7619 &middot; Lodge of the Round Table No. 7762 &middot; Lodge of the Round Table No. 7961 &middot; Round Table Lodge of Sussex No. 7965"),
 ]) + era("Growth", "From the mid-1960s, new lodges appear across the country, usually founded by members of the local Round Tables and often taking the name of their county.", [
     ev("1966&ndash;69", "Lancashire, Essex, Lincolnshire, Staffordshire and Middlesex",
@@ -292,18 +290,18 @@ history_body = """
        "The Lodge of the Round Table in Coventry is consecrated in November 1972, followed in 1974 by the Round Table Lodge of Norfolk and, in October, by the Round Table lodge in Nottinghamshire, set up so that Tablers retiring from Round Table at forty could carry on together in Freemasonry. In 1976 Kentish Round Table Lodge is formed by members of Round Tables in West Kent, and the Round Table Lodge of Derbyshire by ex-Tablers looking to carry on their purpose. The Round Table Lodge of South Cheshire follows in 1977.",
        "Nos. 8424, 8600, 8604, 8685, 8725, 8787"),
 ]) + era("The 1980s", "", [
-    ev("1981&ndash;83", "Surrey, Gloucestershire, South Derbyshire, Somerset and Shropshire",
-       "Table Fellowship Lodge is consecrated in November 1981 by Surrey Freemasons and Round Tablers. Gloucestershire Round Table Lodge is consecrated in January 1982. In 1983 Burton-upon-Trent Tablers found the Round Table Lodge of South Derbyshire, Somerset Tablers Lodge is founded by members of Round Table Area 37, which then covered the whole county, and Shropshire Round Table Lodge is warranted at Shrewsbury.",
-       "Nos. 8989, 9017, 9074, 9075, 9104"),
-    ev("1984&ndash;88", "Derbyshire, Hertfordshire, Suffolk, Essex and Yorkshire",
-       "In June 1984 the Lodge of Fellowship in Derbyshire is consecrated by 29 past and present Round Tablers. It is followed by the Round Table Lodge of Hertfordshire, consecrated in St Albans in April 1987, and in 1988 by the Round Table Lodge of Suffolk and West Essex Round Table Lodge. The Lodge of King Arthur, whose members come from the Yorkshire and Lancashire Tables, also dates from this period.",
-       "Nos. 9123, 9221, 9276, 9310, 9311"),
+    ev("1981&ndash;83", "Surrey, Gloucestershire, South Derbyshire and Somerset",
+       "Table Fellowship Lodge is consecrated in November 1981 by Surrey Freemasons and Round Tablers. Gloucestershire Round Table Lodge is consecrated in January 1982. In 1983 Burton-upon-Trent Tablers found the Round Table Lodge of South Derbyshire, and Somerset Tablers Lodge is founded by members of Round Table Area 37, which then covered the whole county.",
+       "Nos. 8989, 9017, 9074, 9075"),
+    ev("1984&ndash;89", "Shropshire, Derbyshire, Hertfordshire, Suffolk, Essex and Yorkshire",
+       "Shropshire Round Table Lodge is consecrated at Shrewsbury in May 1984, and the next month the Lodge of Fellowship in Derbyshire is consecrated by 29 past and present Round Tablers. The Round Table Lodge of Hertfordshire follows at St Albans in April 1987 and the Round Table Lodge of Suffolk in May 1988. In October 1989 two more are consecrated: West Essex Round Table Lodge, and the Lodge of King Arthur at Ilkley, whose members come from the Yorkshire and Lancashire Tables.",
+       "Nos. 9104, 9123, 9221, 9276, 9310, 9311"),
 ]) + era("The 1990s", "", [
     ev("1993", "Oxfordshire",
        "The Round Table Lodge of Oxfordshire is warranted.",
        "Round Table Lodge of Oxfordshire No. 9509"),
     ev("1994", "Cardiff and North Essex",
-       "The Lodge of Round Table is warranted on 9 March and consecrated on 3 June 1994 in the Duke of Connaught Temple at Cardiff Masonic Hall, bringing the network to Wales. Founded by W.Bro Dr Akram Baig with like-minded Masons, it takes its motto from Round Table: to <em>adopt</em> the principles of Freemasonry, <em>adapt</em> them to the friendship of Round Table, and so <em>improve</em> one&rsquo;s life. Louis Marchesi Lodge in Devon, named after the founder of Round Table, follows around the same time, and in December North Essex Round Table Lodge is warranted at Clacton-on-Sea.",
+       "The Lodge of Round Table is warranted on 9 March and consecrated on 3 June 1994 in the Duke of Connaught Temple at Cardiff Masonic Hall, bringing the network to Wales. Founded by W.Bro Dr Akram Baig with like-minded Masons, it takes its motto from Round Table: to <em>adopt</em> the principles of Freemasonry, <em>adapt</em> them to the friendship of Round Table, and so <em>improve</em> one&rsquo;s life. Louis Marchesi Lodge in Devon, named after the founder of Round Table, follows around the same time, and in December North Essex Round Table Lodge is warranted at Clacton-on-Sea, to be consecrated the following November.",
        "Lodge of Round Table No. 9549 &middot; Louis Marchesi Lodge No. 9558 &middot; North Essex Round Table Lodge No. 9578"),
     ev("1990s", "Ridings Tablers, Beverley",
        "Ridings Tablers Lodge brings the network to East Yorkshire.",
@@ -319,7 +317,7 @@ history_body = """
        "In July the Lodge of Round Table hosts the Reunion weekend in Cardiff, twelve years after the lodge was founded.",
        "Hosted by No. 9549", kind="reunion"),
     ev("2007", "Round Table Lodge joins Normoss",
-       "On 14 March 2007 Round Table Lodge No. 8111, warranted at Cleveleys in 1966, amalgamates with Normoss Lodge No. 8741 on the Fylde coast. Rather than lose the name, the combined lodge becomes Normoss Round Table Lodge.",
+       "On 14 March 2007 Round Table Lodge No. 8111, warranted at Cleveleys in 1966, amalgamates with Normoss Lodge No. 8741 on the Fylde coast. Rather than lose the name, the combined lodge becomes Normoss Round Table Lodge. It has since been erased from the register.",
        "Normoss Round Table Lodge No. 8741 &middot; West Lancashire"),
     ev("2008", "Biennial Reunion in Chester",
        "The Round Table Lodge of South Cheshire hosts the weekend in Chester.",
@@ -328,7 +326,7 @@ history_body = """
        "The Round Table Lodge of Lincolnshire hosts the weekend in the City of Lincoln. By now there are 46 Round Table lodges in England and Wales.",
        "Hosted by No. 8240", kind="reunion"),
 ]) + era("Today", "", [
-    ev("Now", "Almost fifty lodges",
+    ev("Now", "A network of lodges",
        "There are now almost fifty Round Table lodges in England and Wales. Many no longer recruit only from Round Table, but they keep its traditions: fun and fellowship alongside service to the community, and a warm welcome for visitors. Every two years the lodges come together for the Biennial Reunion, a tradition that goes back many years, hosted in turn by one of the lodges.",
        '<a href="/lodges/">See the directory of lodges</a>', kind="rt"),
     ev("2022", "Biennial Reunion at Crewe Hall",
