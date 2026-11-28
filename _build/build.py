@@ -181,7 +181,7 @@ page("lodges", "The Lodges", """
         <tr><td>North Staffordshire Round Table Lodge</td><td>8355</td><td>Stoke-on-Trent</td><td>Staffordshire</td><td><a href="https://www.nsrtl8355.co.uk/">Website</a></td></tr>
         <tr><td>Lodge of Round Table</td><td>8424</td><td>Drapers Hall, Coventry</td><td>Warwickshire</td><td><a href="https://warwickshirefreemasons.org.uk/useful-links/">Province links</a></td></tr>
         <tr><td>Round Table Lodge of Norfolk <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8600</td><td>Norwich</td><td>Norfolk</td><td>&ndash;</td></tr>
-        <tr><td>Round Table Lodge of Nottinghamshire</td><td>8604</td><td>Nottingham</td><td>Nottinghamshire</td><td><a href="https://www.nottinghamshiremasons.co.uk/event-details/round-table-lodge-2024-04-01-17-30">Province calendar</a></td></tr>
+        <tr><td>Round Table of Notts Lodge <span class="muted small">(formerly Round Table Lodge of Nottinghamshire)</span></td><td>8604</td><td>Goldsmith Street, Nottingham</td><td>Nottinghamshire</td><td><a href="https://www.nottinghamshiremasons.co.uk/craft-lodges/round-table-of-notts-lodge">Province page</a></td></tr>
         <tr><td>Kentish Round Table Lodge</td><td>8685</td><td>Sevenoaks</td><td>West Kent</td><td><a href="https://kentishroundtablelodge.weebly.com/">Website</a></td></tr>
         <tr><td>Round Table Lodge of Derbyshire</td><td>8725</td><td>Dore, Sheffield</td><td>Derbyshire</td><td><a href="https://www.derbyshiremason.org/lodges/round-table-lodge-of-derbyshire-8725/">Province page</a></td></tr>
         <tr><td>Normoss Round Table Lodge <span class="muted small">(Round Table Lodge No. 8111, founded 1966, merged into it in 2007)</span> <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8741</td><td>Poulton-le-Fylde</td><td>West Lancashire</td><td>&ndash;</td></tr>
@@ -248,7 +248,7 @@ def era(name, intro, events):
 history_body = """
 <section class="section">
   <div class="wrap narrow prose">
-    <p class="lede-dark">Round Table was built for young men, and it has always had an upper age limit. As Tablers reached it, many looked for a way to keep the friendships and the spirit of service going. Some joined 41 Club; others, who were also Freemasons, started lodges of their own. Over eighty years those lodges have grown into a network across England and Wales and beyond, meeting every two years at the Biennial Reunion.</p>
+    <p class="lede-dark">Round Table was built for young men, and it has always had an upper age limit, for many years forty. As Tablers reached it, many looked for a way to keep the friendships and the spirit of service going. Some joined 41 Club; others, who were also Freemasons, started lodges of their own. Over eighty years those lodges have grown into a network across England and Wales and beyond, meeting every two years at the Biennial Reunion.</p>
     <p class="muted small">This page is a first draft put together from lodge and provincial websites, published lodge records and Reunion papers. Dates are given where a source states them. If you can correct or add to it, please <a href="/contact-us/">get in touch</a>.</p>
   </div>
 </section>
@@ -289,7 +289,7 @@ history_body = """
        "North Staffordshire Round Table Lodge is founded in Stoke-on-Trent; it marked its fiftieth anniversary in 2021.",
        "North Staffordshire Round Table Lodge No. 8355"),
     ev("1970s", "Warwickshire, Norfolk, Nottinghamshire, Kent, Derbyshire and Cheshire",
-       "The Lodge of the Round Table in Coventry is consecrated in November 1972, followed by the Round Table Lodges of Norfolk and Nottinghamshire (both 1974). In 1976 Kentish Round Table Lodge is formed by members of Round Tables in West Kent, and the Round Table Lodge of Derbyshire by ex-Tablers looking to carry on their purpose. The Round Table Lodge of South Cheshire follows in 1977.",
+       "The Lodge of the Round Table in Coventry is consecrated in November 1972, followed in 1974 by the Round Table Lodge of Norfolk and, in October, by the Round Table lodge in Nottinghamshire, set up so that Tablers retiring from Round Table at forty could carry on together in Freemasonry. In 1976 Kentish Round Table Lodge is formed by members of Round Tables in West Kent, and the Round Table Lodge of Derbyshire by ex-Tablers looking to carry on their purpose. The Round Table Lodge of South Cheshire follows in 1977.",
        "Nos. 8424, 8600, 8604, 8685, 8725, 8787"),
 ]) + era("The 1980s", "", [
     ev("1981&ndash;83", "Surrey, Gloucestershire, South Derbyshire, Somerset and Shropshire",
@@ -350,6 +350,7 @@ history_body = """
       <li><a href="https://www.dhi.ac.uk/lane/">Lane&rsquo;s Masonic Records</a> (warrant dates)</li>
       <li><a href="https://www.lincolnshirefreemasons.org/masonic-centres/">Lincolnshire Freemasons: Round Table Lodge No. 8240</a></li>
       <li><a href="https://www.nsrtl8355.co.uk/">North Staffordshire Round Table Lodge No. 8355</a></li>
+      <li><a href="https://www.nottinghamshiremasons.co.uk/craft-lodges/round-table-of-notts-lodge">Nottinghamshire: Round Table of Notts Lodge No. 8604</a></li>
       <li><a href="https://kentishroundtablelodge.weebly.com/">Kentish Round Table Lodge</a></li>
       <li><a href="https://www.derbyshiremason.org/lodges/round-table-lodge-of-derbyshire-8725/">Derbyshire: Round Table Lodge No. 8725</a> and <a href="https://www.derbyshiremason.org/lodges/round-table-lodge-of-south-derbyshire-9074/">No. 9074</a></li>
       <li><a href="https://tablefellowshiplodge.org.uk/our-lodge-history/">Table Fellowship Lodge No. 8989: History</a></li>
