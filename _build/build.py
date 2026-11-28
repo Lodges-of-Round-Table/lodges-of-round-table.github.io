@@ -172,7 +172,7 @@ page("lodges", "The Lodges", """
         <tr><td>Lodge of Harmony <span class="muted small">(founded 1951 at the request of Bristol&rsquo;s Round Tables)</span></td><td>7127</td><td>Freemasons&rsquo; Hall, Park Street, Bristol</td><td>Bristol</td><td><a href="https://www.bristolmasons.co.uk/lodges/#:~:text=The%20Lodge%20of%20Harmony">Province page</a></td></tr>
         <tr><td>Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>7619</td><td>London</td><td>Metropolitan</td><td>&ndash;</td></tr>
         <tr><td>Lodge of the Round Table</td><td>7762</td><td>Leicester</td><td>Leicestershire &amp; Rutland</td><td><a href="https://www.roundtable7762.org.uk/">Website</a></td></tr>
-        <tr><td>Lodge of the Round Table <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>7961</td><td>Worcestershire</td><td>Worcestershire</td><td>&ndash;</td></tr>
+        <tr><td>Lodge of the Round Table <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>7961</td><td>Northfield, Birmingham</td><td>Worcestershire</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge of Sussex <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>7965</td><td>Brighton</td><td>Sussex</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8111</td><td>Cleveleys, Blackpool</td><td>West Lancashire</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge of Essex</td><td>8217</td><td>Hutton</td><td>Essex</td><td><a href="https://essexfreemasons.org.uk/calendar/l8217-round-table-lodge-of-essex-4-1713139200">Province calendar</a></td></tr>
@@ -185,6 +185,7 @@ page("lodges", "The Lodges", """
         <tr><td>Round Table Lodge of Nottinghamshire</td><td>8604</td><td>Nottingham</td><td>Nottinghamshire</td><td><a href="https://www.nottinghamshiremasons.co.uk/event-details/round-table-lodge-2024-04-01-17-30">Province calendar</a></td></tr>
         <tr><td>Kentish Round Table Lodge</td><td>8685</td><td>Sevenoaks</td><td>West Kent</td><td><a href="https://kentishroundtablelodge.weebly.com/">Website</a></td></tr>
         <tr><td>Round Table Lodge of Derbyshire</td><td>8725</td><td>Dore, Sheffield</td><td>Derbyshire</td><td><a href="https://www.derbyshiremason.org/lodges/round-table-lodge-of-derbyshire-8725/">Province page</a></td></tr>
+        <tr><td>Normoss Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8741</td><td>Poulton-le-Fylde</td><td>West Lancashire</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge of South Cheshire <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8787</td><td>Sandbach</td><td>Cheshire</td><td>&ndash;</td></tr>
         <tr><td>Table Fellowship Lodge</td><td>8989</td><td>Surbiton</td><td>Surrey</td><td><a href="https://tablefellowshiplodge.org.uk/">Website</a></td></tr>
         <tr><td>Gloucestershire Round Table Lodge</td><td>9017</td><td>Wotton-under-Edge</td><td>Gloucestershire</td><td><a href="https://www.glosmasons.org.uk/lodges/gloucestershire-round-table-lodge-no-9017/">Province page</a></td></tr>
@@ -279,7 +280,7 @@ history_body = """
        "Bristol&rsquo;s Round Tables ask for a lodge of their own. Lodge of Harmony is established in 1951 and consecrated in January 1952, still meeting today at Freemasons&rsquo; Hall in Park Street.",
        "Lodge of Harmony No. 7127 &middot; Bristol"),
     ev("1958", "The Round Table name arrives",
-       "Round Table Lodge in London is warranted, the earliest lodge we have found that carries the Round Table name itself. The Lodge of the Round Table in Leicester follows in 1961, and lodges in Worcestershire and Sussex soon after.",
+       "Round Table Lodge in London is warranted, the earliest lodge we have found that carries the Round Table name itself. The Lodge of the Round Table in Leicester follows in 1961, and in 1964 lodges are warranted at Northfield in Worcestershire and in Brighton.",
        "Round Table Lodge No. 7619 &middot; Lodge of the Round Table No. 7762 &middot; Lodge of the Round Table No. 7961 &middot; Round Table Lodge of Sussex No. 7965"),
 ]) + era("Growth", "From the mid-1960s, new lodges appear across the country, usually founded by members of the local Round Tables and often taking the name of their county.", [
     ev("1966&ndash;69", "Lancashire, Essex, Lincolnshire, Staffordshire and Middlesex",
@@ -289,15 +290,15 @@ history_body = """
        "North Staffordshire Round Table Lodge is founded in Stoke-on-Trent; it marked its fiftieth anniversary in 2021.",
        "North Staffordshire Round Table Lodge No. 8355"),
     ev("1970s", "Warwickshire, Norfolk, Nottinghamshire, Kent, Derbyshire and Cheshire",
-       "The Lodge of the Round Table in Coventry is consecrated in November 1972, followed by the Round Table Lodges of Norfolk and Nottinghamshire (both 1974). In 1976 Kentish Round Table Lodge is formed by members of Round Tables in West Kent, and the Round Table Lodge of Derbyshire by ex-Tablers looking to carry on their purpose. The Round Table Lodge of South Cheshire follows in 1977.",
-       "Nos. 8424, 8600, 8604, 8685, 8725, 8787"),
+       "The Lodge of the Round Table in Coventry is consecrated in November 1972, followed by the Round Table Lodges of Norfolk and Nottinghamshire (both 1974). In 1976 Kentish Round Table Lodge is formed by members of Round Tables in West Kent, the Round Table Lodge of Derbyshire by ex-Tablers looking to carry on their purpose, and Normoss Round Table Lodge on the Fylde coast of Lancashire. The Round Table Lodge of South Cheshire follows in 1977.",
+       "Nos. 8424, 8600, 8604, 8685, 8725, 8741, 8787"),
 ]) + era("The 1980s", "", [
-    ev("1981&ndash;83", "Surrey, Gloucestershire, South Derbyshire and Somerset",
-       "Table Fellowship Lodge is consecrated in November 1981 by Surrey Freemasons and Round Tablers. Gloucestershire Round Table Lodge is consecrated in January 1982. In 1983 Burton-upon-Trent Tablers found the Round Table Lodge of South Derbyshire, and Somerset Tablers Lodge is founded by members of Round Table Area 37, which then covered the whole county.",
-       "Nos. 8989, 9017, 9074, 9075"),
-    ev("1984&ndash;88", "Shropshire, Hertfordshire, Suffolk, Essex and Yorkshire",
-       "Shropshire Round Table Lodge is followed in June 1984 by the Lodge of Fellowship in Derbyshire, consecrated by 29 past and present Round Tablers, then by the Round Table Lodge of Hertfordshire, consecrated in St Albans in April 1987, and in 1988 by the Round Table Lodge of Suffolk and West Essex Round Table Lodge. The Lodge of King Arthur, whose members come from the Yorkshire and Lancashire Tables, also dates from this period.",
-       "Nos. 9104, 9123, 9221, 9276, 9310, 9311"),
+    ev("1981&ndash;83", "Surrey, Gloucestershire, South Derbyshire, Somerset and Shropshire",
+       "Table Fellowship Lodge is consecrated in November 1981 by Surrey Freemasons and Round Tablers. Gloucestershire Round Table Lodge is consecrated in January 1982. In 1983 Burton-upon-Trent Tablers found the Round Table Lodge of South Derbyshire, Somerset Tablers Lodge is founded by members of Round Table Area 37, which then covered the whole county, and Shropshire Round Table Lodge is warranted at Shrewsbury.",
+       "Nos. 8989, 9017, 9074, 9075, 9104"),
+    ev("1984&ndash;88", "Derbyshire, Hertfordshire, Suffolk, Essex and Yorkshire",
+       "In June 1984 the Lodge of Fellowship in Derbyshire is consecrated by 29 past and present Round Tablers. It is followed by the Round Table Lodge of Hertfordshire, consecrated in St Albans in April 1987, and in 1988 by the Round Table Lodge of Suffolk and West Essex Round Table Lodge. The Lodge of King Arthur, whose members come from the Yorkshire and Lancashire Tables, also dates from this period.",
+       "Nos. 9123, 9221, 9276, 9310, 9311"),
 ]) + era("The 1990s", "", [
     ev("1993", "Oxfordshire",
        "The Round Table Lodge of Oxfordshire is warranted.",
