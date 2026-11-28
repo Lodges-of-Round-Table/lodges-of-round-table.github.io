@@ -191,6 +191,7 @@ page("lodges", "The Lodges", """
         <tr><td>Round Table Lodge of South Derbyshire</td><td>9074</td><td>Burton upon Trent</td><td>Derbyshire</td><td><a href="https://www.derbyshiremason.org/lodges/round-table-lodge-of-south-derbyshire-9074/">Province page</a></td></tr>
         <tr><td>Somerset Tablers Lodge</td><td>9075</td><td>Ilminster</td><td>Somerset</td><td><a href="https://www.somersetfreemasons.org/category/zlodges/9075/">Province page</a></td></tr>
         <tr><td>The Shropshire Round Table Lodge</td><td>9104</td><td>Shropshire</td><td>Shropshire</td><td><a href="https://www.shropshiremasons.org.uk/craft-lodges/the-shropshire-round-table-lodge">Province page</a></td></tr>
+        <tr><td>Lodge of Fellowship <span class="muted small">(founded 1984 by 29 past and present Round Tablers)</span></td><td>9123</td><td>Derby area</td><td>Derbyshire</td><td><a href="https://www.derbyshiremason.org/lodges/lodge-of-fellowship-9123/">Province page</a></td></tr>
         <tr><td>Round Table Lodge of Hertfordshire</td><td>9221</td><td>St Albans</td><td>Hertfordshire</td><td><a href="https://pglherts.org/province/lodges/round-table-lodge-of-hertfordshire/">Province page</a></td></tr>
         <tr><td>Round Table Lodge of Suffolk <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>9276</td><td>Ipswich</td><td>Suffolk</td><td>&ndash;</td></tr>
         <tr><td>West Essex Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>9310</td><td>Chingford</td><td>Essex</td><td>&ndash;</td></tr>
@@ -295,8 +296,8 @@ history_body = """
        "Table Fellowship Lodge is consecrated in November 1981 by Surrey Freemasons and Round Tablers. Gloucestershire Round Table Lodge is consecrated in January 1982. In 1983 Burton-upon-Trent Tablers found the Round Table Lodge of South Derbyshire, and Somerset Tablers Lodge is founded by members of Round Table Area 37, which then covered the whole county.",
        "Nos. 8989, 9017, 9074, 9075"),
     ev("1984&ndash;88", "Shropshire, Hertfordshire, Suffolk, Essex and Yorkshire",
-       "Shropshire Round Table Lodge is followed by the Round Table Lodge of Hertfordshire, consecrated in St Albans in April 1987, and in 1988 by the Round Table Lodge of Suffolk and West Essex Round Table Lodge. The Lodge of King Arthur, whose members come from the Yorkshire and Lancashire Tables, also dates from this period.",
-       "Nos. 9104, 9221, 9276, 9310, 9311"),
+       "Shropshire Round Table Lodge is followed in June 1984 by the Lodge of Fellowship in Derbyshire, consecrated by 29 past and present Round Tablers, then by the Round Table Lodge of Hertfordshire, consecrated in St Albans in April 1987, and in 1988 by the Round Table Lodge of Suffolk and West Essex Round Table Lodge. The Lodge of King Arthur, whose members come from the Yorkshire and Lancashire Tables, also dates from this period.",
+       "Nos. 9104, 9123, 9221, 9276, 9310, 9311"),
 ]) + era("The 1990s", "", [
     ev("1993", "Oxfordshire",
        "The Round Table Lodge of Oxfordshire is warranted.",
@@ -351,6 +352,8 @@ history_body = """
       <li><a href="https://tablefellowshiplodge.org.uk/our-lodge-history/">Table Fellowship Lodge No. 8989: History</a></li>
       <li><a href="https://www.glosmasons.org.uk/lodges/gloucestershire-round-table-lodge-no-9017/">Gloucestershire Round Table Lodge No. 9017</a></li>
       <li><a href="https://www.somersetfreemasons.org/?p=1728">Somerset Tablers Lodge No. 9075</a></li>
+      <li><a href="https://www.derbyshiremason.org/lodges/lodge-of-fellowship-9123/">Derbyshire: Lodge of Fellowship No. 9123</a></li>
+      <li><a href="https://www.ugle.org.uk/become-freemason/special-interest-lodges/special-interest-lodges-profiles?field_special_interest_target_id=949">UGLE Special Interest Lodges: Round Table</a></li>
       <li><a href="https://pglherts.org/province/lodges/round-table-lodge-of-hertfordshire/">Round Table Lodge of Hertfordshire No. 9221</a></li>
       <li><a href="https://henleyfreemasons.uk/round-table-thames-valley-lodge-no-9697/">Round Table Thames Valley Lodge No. 9697</a></li>
       <li><em>The Reason Why: A History of the Masonic Province of South Wales</em> (South Wales Masonic History Group, 2012; ISBN 978-0-9571282-0-0), pp. 688&ndash;689: Lodge of Round Table No. 9549, compiled by W.Bro David Lewis, Secretary</li>
