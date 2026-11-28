@@ -174,7 +174,6 @@ page("lodges", "The Lodges", """
         <tr><td>Lodge of the Round Table</td><td>7762</td><td>Leicester</td><td>Leicestershire &amp; Rutland</td><td><a href="https://www.roundtable7762.org.uk/">Website</a></td></tr>
         <tr><td>Lodge of the Round Table <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>7961</td><td>Northfield, Birmingham</td><td>Worcestershire</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge of Sussex <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>7965</td><td>Brighton</td><td>Sussex</td><td>&ndash;</td></tr>
-        <tr><td>Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8111</td><td>Cleveleys, Blackpool</td><td>West Lancashire</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge of Essex</td><td>8217</td><td>Hutton</td><td>Essex</td><td><a href="https://essexfreemasons.org.uk/calendar/l8217-round-table-lodge-of-essex-4-1713139200">Province calendar</a></td></tr>
         <tr><td>Round Table Lodge of Lincolnshire</td><td>8240</td><td>Horncastle</td><td>Lincolnshire</td><td><a href="https://www.lincolnshirefreemasons.org/masonic-centres/">Province page</a></td></tr>
         <tr><td>Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8273</td><td>Wednesbury</td><td>Staffordshire</td><td>&ndash;</td></tr>
@@ -185,7 +184,7 @@ page("lodges", "The Lodges", """
         <tr><td>Round Table Lodge of Nottinghamshire</td><td>8604</td><td>Nottingham</td><td>Nottinghamshire</td><td><a href="https://www.nottinghamshiremasons.co.uk/event-details/round-table-lodge-2024-04-01-17-30">Province calendar</a></td></tr>
         <tr><td>Kentish Round Table Lodge</td><td>8685</td><td>Sevenoaks</td><td>West Kent</td><td><a href="https://kentishroundtablelodge.weebly.com/">Website</a></td></tr>
         <tr><td>Round Table Lodge of Derbyshire</td><td>8725</td><td>Dore, Sheffield</td><td>Derbyshire</td><td><a href="https://www.derbyshiremason.org/lodges/round-table-lodge-of-derbyshire-8725/">Province page</a></td></tr>
-        <tr><td>Normoss Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8741</td><td>Poulton-le-Fylde</td><td>West Lancashire</td><td>&ndash;</td></tr>
+        <tr><td>Normoss Round Table Lodge <span class="muted small">(Round Table Lodge No. 8111, founded 1966, merged into it in 2007)</span> <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8741</td><td>Poulton-le-Fylde</td><td>West Lancashire</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge of South Cheshire <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8787</td><td>Sandbach</td><td>Cheshire</td><td>&ndash;</td></tr>
         <tr><td>Table Fellowship Lodge</td><td>8989</td><td>Surbiton</td><td>Surrey</td><td><a href="https://tablefellowshiplodge.org.uk/">Website</a></td></tr>
         <tr><td>Gloucestershire Round Table Lodge</td><td>9017</td><td>Wotton-under-Edge</td><td>Gloucestershire</td><td><a href="https://www.glosmasons.org.uk/lodges/gloucestershire-round-table-lodge-no-9017/">Province page</a></td></tr>
@@ -290,8 +289,8 @@ history_body = """
        "North Staffordshire Round Table Lodge is founded in Stoke-on-Trent; it marked its fiftieth anniversary in 2021.",
        "North Staffordshire Round Table Lodge No. 8355"),
     ev("1970s", "Warwickshire, Norfolk, Nottinghamshire, Kent, Derbyshire and Cheshire",
-       "The Lodge of the Round Table in Coventry is consecrated in November 1972, followed by the Round Table Lodges of Norfolk and Nottinghamshire (both 1974). In 1976 Kentish Round Table Lodge is formed by members of Round Tables in West Kent, the Round Table Lodge of Derbyshire by ex-Tablers looking to carry on their purpose, and Normoss Round Table Lodge on the Fylde coast of Lancashire. The Round Table Lodge of South Cheshire follows in 1977.",
-       "Nos. 8424, 8600, 8604, 8685, 8725, 8741, 8787"),
+       "The Lodge of the Round Table in Coventry is consecrated in November 1972, followed by the Round Table Lodges of Norfolk and Nottinghamshire (both 1974). In 1976 Kentish Round Table Lodge is formed by members of Round Tables in West Kent, and the Round Table Lodge of Derbyshire by ex-Tablers looking to carry on their purpose. The Round Table Lodge of South Cheshire follows in 1977.",
+       "Nos. 8424, 8600, 8604, 8685, 8725, 8787"),
 ]) + era("The 1980s", "", [
     ev("1981&ndash;83", "Surrey, Gloucestershire, South Derbyshire, Somerset and Shropshire",
        "Table Fellowship Lodge is consecrated in November 1981 by Surrey Freemasons and Round Tablers. Gloucestershire Round Table Lodge is consecrated in January 1982. In 1983 Burton-upon-Trent Tablers found the Round Table Lodge of South Derbyshire, Somerset Tablers Lodge is founded by members of Round Table Area 37, which then covered the whole county, and Shropshire Round Table Lodge is warranted at Shrewsbury.",
@@ -319,6 +318,9 @@ history_body = """
     ev("2006", "Biennial Reunion in Cardiff",
        "In July the Lodge of Round Table hosts the Reunion weekend in Cardiff, twelve years after the lodge was founded.",
        "Hosted by No. 9549", kind="reunion"),
+    ev("2007", "Round Table Lodge joins Normoss",
+       "On 14 March 2007 Round Table Lodge No. 8111, warranted at Cleveleys in 1966, amalgamates with Normoss Lodge No. 8741 on the Fylde coast. Rather than lose the name, the combined lodge becomes Normoss Round Table Lodge.",
+       "Normoss Round Table Lodge No. 8741 &middot; West Lancashire"),
     ev("2008", "Biennial Reunion in Chester",
        "The Round Table Lodge of South Cheshire hosts the weekend in Chester.",
        "Hosted by No. 8787", kind="reunion"),
