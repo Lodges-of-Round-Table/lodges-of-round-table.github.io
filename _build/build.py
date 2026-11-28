@@ -180,7 +180,7 @@ page("lodges", "The Lodges", """
         <tr><td>Round Table Lodge <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8273</td><td>Wednesbury</td><td>Staffordshire</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge of Middlesex</td><td>8301</td><td>Twickenham</td><td>Middlesex</td><td><a href="http://www.roundtablelodgeofmiddlesex.org.uk">Website</a></td></tr>
         <tr><td>North Staffordshire Round Table Lodge</td><td>8355</td><td>Stoke-on-Trent</td><td>Staffordshire</td><td><a href="https://www.nsrtl8355.co.uk/">Website</a></td></tr>
-        <tr><td>Lodge of Round Table</td><td>8424</td><td>Warwickshire</td><td>Warwickshire</td><td><a href="https://warwickshirefreemasons.org.uk/useful-links/">Province links</a></td></tr>
+        <tr><td>Lodge of Round Table</td><td>8424</td><td>Drapers Hall, Coventry</td><td>Warwickshire</td><td><a href="https://warwickshirefreemasons.org.uk/useful-links/">Province links</a></td></tr>
         <tr><td>Round Table Lodge of Norfolk <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8600</td><td>Norwich</td><td>Norfolk</td><td>&ndash;</td></tr>
         <tr><td>Round Table Lodge of Nottinghamshire</td><td>8604</td><td>Nottingham</td><td>Nottinghamshire</td><td><a href="https://www.nottinghamshiremasons.co.uk/event-details/round-table-lodge-2024-04-01-17-30">Province calendar</a></td></tr>
         <tr><td>Kentish Round Table Lodge</td><td>8685</td><td>Sevenoaks</td><td>West Kent</td><td><a href="https://kentishroundtablelodge.weebly.com/">Website</a></td></tr>
@@ -279,7 +279,7 @@ history_body = """
        "Bristol&rsquo;s Round Tables ask for a lodge of their own. Lodge of Harmony is established in 1951 and consecrated in January 1952, still meeting today at Freemasons&rsquo; Hall in Park Street.",
        "Lodge of Harmony No. 7127 &middot; Bristol"),
     ev("1958", "The Round Table name arrives",
-       "Round Table Lodge in London is warranted, the earliest lodge we have found that carries the Round Table name itself. In the years that follow, lodges of the Round Table are formed in Leicester, Worcestershire and Sussex.",
+       "Round Table Lodge in London is warranted, the earliest lodge we have found that carries the Round Table name itself. The Lodge of the Round Table in Leicester follows in 1961, and lodges in Worcestershire and Sussex soon after.",
        "Round Table Lodge No. 7619 &middot; Lodge of the Round Table No. 7762 &middot; Lodge of the Round Table No. 7961 &middot; Round Table Lodge of Sussex No. 7965"),
 ]) + era("Growth", "From the mid-1960s, new lodges appear across the country, usually founded by members of the local Round Tables and often taking the name of their county.", [
     ev("1966&ndash;69", "Lancashire, Essex, Lincolnshire, Staffordshire and Middlesex",
@@ -289,7 +289,7 @@ history_body = """
        "North Staffordshire Round Table Lodge is founded in Stoke-on-Trent; it marked its fiftieth anniversary in 2021.",
        "North Staffordshire Round Table Lodge No. 8355"),
     ev("1970s", "Warwickshire, Norfolk, Nottinghamshire, Kent, Derbyshire and Cheshire",
-       "The Lodge of Round Table in Warwickshire is followed by the Round Table Lodges of Norfolk and Nottinghamshire (both 1974). In 1976 Kentish Round Table Lodge is formed by members of Round Tables in West Kent, and the Round Table Lodge of Derbyshire by ex-Tablers looking to carry on their purpose. The Round Table Lodge of South Cheshire follows in 1977.",
+       "The Lodge of the Round Table in Coventry is consecrated in November 1972, followed by the Round Table Lodges of Norfolk and Nottinghamshire (both 1974). In 1976 Kentish Round Table Lodge is formed by members of Round Tables in West Kent, and the Round Table Lodge of Derbyshire by ex-Tablers looking to carry on their purpose. The Round Table Lodge of South Cheshire follows in 1977.",
        "Nos. 8424, 8600, 8604, 8685, 8725, 8787"),
 ]) + era("The 1980s", "", [
     ev("1981&ndash;83", "Surrey, Gloucestershire, South Derbyshire and Somerset",
