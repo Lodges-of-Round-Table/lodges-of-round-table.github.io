@@ -174,3 +174,17 @@ table.lodges { width: 100%; border-collapse: collapse; font-size: .97rem; }
 .ev.reveal.seen { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .ev.reveal { opacity: 1; transform: none; transition: none; } }
 @media (max-width: 640px) { .explorer { top: 0; position: relative; } .track-ticks span:nth-child(even) { display: none; } }
+
+/* Lodges: sub-lines, former lodges */
+.lodges .sub { display: block; font-size: .8rem; color: var(--muted); margin-top: .15rem; }
+.former { margin-top: 2.5rem; border-top: 2px solid var(--line); padding-top: 1rem; }
+.former summary { cursor: pointer; font-family: var(--serif); font-size: 1.35rem; color: var(--navy); font-weight: 600; display: flex; align-items: baseline; gap: .8rem; list-style: none; }
+.former summary::-webkit-details-marker { display: none; }
+.former summary::before { content: "\25B8"; color: var(--gold); transition: transform .2s; display: inline-block; }
+.former[open] summary::before { transform: rotate(90deg); }
+.former-table td { vertical-align: top; }
+.status { display: inline-block; font-size: .75rem; font-weight: 600; padding: .1rem .55rem; border-radius: 999px; background: var(--alt); color: var(--muted); }
+.status-merged, .status-renamed { background: var(--gold-soft); color: #8a6a1f; }
+.status-closed { background: #f3e1e2; color: #8e1c24; }
+.became { display: block; color: var(--navy); margin-bottom: .2rem; }
+.status { white-space: nowrap; }

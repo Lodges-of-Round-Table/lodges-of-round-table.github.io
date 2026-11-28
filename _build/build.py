@@ -155,69 +155,80 @@ page("", "Home", """
 """, active="home", hero=("cardiff-bay-sunset.jpg", None, "Friendship, tradition and the spirit of Round Table", None, True))
 
 # ---------------------------------------------------------------- Lodges list
-page("lodges", "The Lodges", """
+import sys as _sys; _sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from lodges_data import LODGES
+
+def _name_cell(l):
+    bits = [l["name"]]
+    if l.get("formerly"): bits.append(f'<span class="sub">Formerly {l["formerly"]}</span>')
+    if l.get("note"): bits.append(f'<span class="sub">{l["note"]}</span>')
+    return "".join(bits)
+
+def _link(l):
+    return f'<a href="{l["url"]}">{l.get("link","Website")}</a>' if l.get("url") else '&ndash;'
+
+active = [l for l in LODGES if l.get("status","active") == "active"]
+active.sort(key=lambda l: (not l.get("pin"), l["no"]))
+former = sorted([l for l in LODGES if l.get("status","active") != "active"], key=lambda l: l["no"])
+STATUS = {"renamed": "Renamed", "merged": "Merged", "closed": "Closed", "unknown": "Unknown"}
+
+active_rows = "\n".join(
+    f'        <tr id="lodge-{l["no"]}"><td>{_name_cell(l)}</td><td>{l["no"]}</td><td>{l["meets"]}</td><td>{l["province"]}</td><td>{_link(l)}</td></tr>'
+    for l in active)
+former_rows = "\n".join(
+    f'        <tr id="lodge-{l["no"]}"><td>{_name_cell(l)}<span class="sub">{l["meets"]}, {l["province"]}</span></td><td>{l["no"]}</td>'
+    f'<td>{l.get("founded","&ndash;")}</td><td><span class="status status-{l["status"]}">{STATUS[l["status"]]}</span>'
+    f'{"<br>" + l["change"] if l.get("change") else ""}</td><td>{('<strong class="became">Became ' + l["became"] + '</strong>') if l.get("became") else ""}{l.get("detail","")}</td></tr>'
+    for l in former)
+
+page("lodges", "The Lodges", f"""
 <section class="section">
   <div class="wrap narrow prose">
-    <p>There are almost fifty Round Table lodges in England and Wales, with a few overseas. This directory is a work in progress. If your lodge is missing or the details are wrong, please <a href="/contact-us/">let us know</a>.</p>
+    <p>The Round Table lodges were founded by Tablers and ex-Tablers who were also Freemasons. Below are the {len(active)} lodges we know of that meet today, followed by a record of those that have since merged, closed or changed their names.</p>
+    <p>This directory is a work in progress. If your lodge is missing or the details are wrong, please <a href="/contact-us/">let us know</a>.</p>
   </div>
   <div class="wrap">
-    <label class="filter">Search the list <input type="search" id="lodge-filter" placeholder="Name, number or area"></label>
+    <label class="filter">Search the list <input type="search" id="lodge-filter" placeholder="Name, number, area or former name"></label>
     <div class="table-wrap">
     <table class="lodges" id="lodges">
       <thead><tr><th scope="col">Lodge</th><th scope="col">No.</th><th scope="col">Meets in</th><th scope="col">Province</th><th scope="col">Website</th></tr></thead>
       <tbody>
-        <!-- To add a lodge, copy one <tr> block below and change the details. -->
-        <tr><td>Lodge of Round Table</td><td>9549</td><td>Cardiff</td><td>South Wales</td><td><a href="/cardiff-2026/">This site</a></td></tr>
-        <tr><td>Astolat Lodge <span class="muted small">(founded 1942 with members drawn from Round Table)</span></td><td>5848</td><td>Weybourne House, Guildford</td><td>Surrey</td><td><a href="https://astolat.org/history/">Website</a></td></tr>
-        <tr><td>Lodge of Harmony <span class="muted small">(founded 1951 at the request of Bristol&rsquo;s Round Tables)</span></td><td>7127</td><td>Freemasons&rsquo; Hall, Park Street, Bristol</td><td>Bristol</td><td><a href="https://www.bristolmasons.co.uk/lodges/#:~:text=The%20Lodge%20of%20Harmony">Province page</a></td></tr>
-        <tr><td>Round Table Lodge</td><td>7619</td><td>London</td><td>Metropolitan</td><td>&ndash;</td></tr>
-        <tr><td>Lodge of the Round Table</td><td>7762</td><td>Leicester</td><td>Leicestershire &amp; Rutland</td><td><a href="https://www.roundtable7762.org.uk/">Website</a></td></tr>
-        <tr><td>Lodge of the Round Table</td><td>7961</td><td>Northfield, Birmingham</td><td>Worcestershire</td><td>&ndash;</td></tr>
-        <tr><td>Round Table Lodge of Essex</td><td>8217</td><td>Hutton</td><td>Essex</td><td><a href="https://essexfreemasons.org.uk/calendar/l8217-round-table-lodge-of-essex-4-1713139200">Province calendar</a></td></tr>
-        <tr><td>Round Table Lodge of Lincolnshire</td><td>8240</td><td>Horncastle</td><td>Lincolnshire</td><td><a href="https://www.lincolnshirefreemasons.org/masonic-centres/">Province page</a></td></tr>
-        <tr><td>Round Table Lodge</td><td>8273</td><td>Wednesbury</td><td>Staffordshire</td><td>&ndash;</td></tr>
-        <tr><td>Round Table Lodge of Middlesex</td><td>8301</td><td>Twickenham</td><td>Middlesex</td><td><a href="http://www.roundtablelodgeofmiddlesex.org.uk">Website</a></td></tr>
-        <tr><td>North Staffordshire Round Table Lodge</td><td>8355</td><td>Stoke-on-Trent</td><td>Staffordshire</td><td><a href="https://www.nsrtl8355.co.uk/">Website</a></td></tr>
-        <tr><td>Lodge of Round Table</td><td>8424</td><td>Drapers Hall, Coventry</td><td>Warwickshire</td><td><a href="https://warwickshirefreemasons.org.uk/useful-links/">Province links</a></td></tr>
-        <tr><td>Round Table Lodge of Norfolk</td><td>8600</td><td>Norwich</td><td>Norfolk</td><td>&ndash;</td></tr>
-        <tr><td>Round Table of Notts Lodge <span class="muted small">(formerly Round Table Lodge of Nottinghamshire)</span></td><td>8604</td><td>Goldsmith Street, Nottingham</td><td>Nottinghamshire</td><td><a href="https://www.nottinghamshiremasons.co.uk/craft-lodges/round-table-of-notts-lodge">Province page</a></td></tr>
-        <tr><td>Kentish Round Table Lodge</td><td>8685</td><td>Sevenoaks</td><td>West Kent</td><td><a href="https://kentishroundtablelodge.weebly.com/">Website</a></td></tr>
-        <tr><td>Round Table Lodge of Derbyshire</td><td>8725</td><td>Dore, Sheffield</td><td>Derbyshire</td><td><a href="https://www.derbyshiremason.org/lodges/round-table-lodge-of-derbyshire-8725/">Province page</a></td></tr>
-        <tr><td>Round Table Lodge of South Cheshire <span class="check" title="Found in historical records only; please confirm it still meets">&dagger;</span></td><td>8787</td><td>Sandbach</td><td>Cheshire</td><td>&ndash;</td></tr>
-        <tr><td>Table Fellowship Lodge</td><td>8989</td><td>Surbiton</td><td>Surrey</td><td><a href="https://tablefellowshiplodge.org.uk/">Website</a></td></tr>
-        <tr><td>Gloucestershire Round Table Lodge</td><td>9017</td><td>Wotton-under-Edge</td><td>Gloucestershire</td><td><a href="https://www.glosmasons.org.uk/lodges/gloucestershire-round-table-lodge-no-9017/">Province page</a></td></tr>
-        <tr><td>Round Table Lodge of South Derbyshire</td><td>9074</td><td>Burton upon Trent</td><td>Derbyshire</td><td><a href="https://www.derbyshiremason.org/lodges/round-table-lodge-of-south-derbyshire-9074/">Province page</a></td></tr>
-        <tr><td>Somerset Tablers Lodge</td><td>9075</td><td>Ilminster</td><td>Somerset</td><td><a href="https://www.somersetfreemasons.org/category/zlodges/9075/">Province page</a></td></tr>
-        <tr><td>The Shropshire Round Table Lodge</td><td>9104</td><td>Shropshire</td><td>Shropshire</td><td><a href="https://www.shropshiremasons.org.uk/craft-lodges/the-shropshire-round-table-lodge">Province page</a></td></tr>
-        <tr><td>Lodge of Fellowship <span class="muted small">(founded 1984 by 29 past and present Round Tablers)</span></td><td>9123</td><td>Derby area</td><td>Derbyshire</td><td><a href="https://www.derbyshiremason.org/lodges/lodge-of-fellowship-9123/">Province page</a></td></tr>
-        <tr><td>Round Table Lodge of Hertfordshire</td><td>9221</td><td>St Albans</td><td>Hertfordshire</td><td><a href="https://pglherts.org/province/lodges/round-table-lodge-of-hertfordshire/">Province page</a></td></tr>
-        <tr><td>Round Table Lodge of Suffolk</td><td>9276</td><td>Ipswich</td><td>Suffolk</td><td>&ndash;</td></tr>
-        <tr><td>West Essex Round Table Lodge</td><td>9310</td><td>Chingford</td><td>Essex</td><td>&ndash;</td></tr>
-        <tr><td>Lodge of King Arthur</td><td>9311</td><td>Cunliffe Road, Ilkley</td><td>Yorkshire, West Riding</td><td>&ndash;</td></tr>
-        <tr><td>Round Table Lodge of Oxfordshire</td><td>9509</td><td>Oxfordshire</td><td>Oxfordshire</td><td><a href="https://roundtablelodgeoxon.com/">Website</a></td></tr>
-        <tr><td>Louis Marchesi Lodge <span class="muted small">(named after Round Table&rsquo;s founder)</span></td><td>9558</td><td>Uffculme</td><td>Devonshire</td><td>&ndash;</td></tr>
-        <tr><td>North Essex Round Table Lodge</td><td>9578</td><td>Clacton-on-Sea</td><td>Essex</td><td>&ndash;</td></tr>
-        <tr><td>Ridings Tablers Lodge</td><td>9586</td><td>Beverley</td><td>Yorkshire North &amp; East Ridings</td><td><a href="https://justbeverley.co.uk/articles/ridings-tablers-lodge">Profile</a></td></tr>
-        <tr><td>Round Table Thames Valley Lodge</td><td>9697</td><td>Henley-on-Thames</td><td>Oxfordshire</td><td><a href="https://henleyfreemasons.uk/round-table-thames-valley-lodge-no-9697/">Website</a></td></tr>
-        <tr><td>Round Table Lodge</td><td>9711</td><td>Nairobi, Kenya</td><td>District of East Africa</td><td>&ndash;</td></tr>
+{active_rows}
       </tbody>
     </table>
     </div>
-    <p id="no-match" class="muted" hidden>No lodges match that search.</p>
-    <p class="muted small">&dagger; Not found in current lodge records, so it may have closed, merged or changed its name. Last checked November 2026.</p>
+    <p id="no-match" class="muted" hidden>No current lodges match that search.</p>
+
+    <details class="former" id="former">
+      <summary><span>Former lodges</span> <span class="muted small">{len(former)} merged, closed or status unknown</span></summary>
+      <p class="muted small">Lodges that are no longer on the active list, kept here so the record of the network is complete.</p>
+      <div class="table-wrap">
+      <table class="lodges former-table">
+        <thead><tr><th scope="col">Lodge</th><th scope="col">No.</th><th scope="col">Founded</th><th scope="col">Status</th><th scope="col">What happened</th></tr></thead>
+        <tbody>
+{former_rows}
+        </tbody>
+      </table>
+      </div>
+    </details>
+    <p class="muted small">Last checked November 2026.</p>
   </div>
 </section>
 <script>
-(function(){
-  var input=document.getElementById('lodge-filter'),rows=document.querySelectorAll('#lodges tbody tr'),none=document.getElementById('no-match');
-  input.addEventListener('input',function(){
-    var q=input.value.trim().toLowerCase(),shown=0;
-    rows.forEach(function(r){var hit=r.textContent.toLowerCase().indexOf(q)>-1;r.hidden=!hit;if(hit)shown++;});
+(function(){{
+  var input=document.getElementById('lodge-filter'),rows=document.querySelectorAll('#lodges tbody tr'),frows=document.querySelectorAll('.former-table tbody tr'),none=document.getElementById('no-match'),det=document.getElementById('former');
+  function run(){{
+    var q=input.value.trim().toLowerCase(),shown=0,fshown=0;
+    rows.forEach(function(r){{var hit=r.textContent.toLowerCase().indexOf(q)>-1;r.hidden=!hit;if(hit)shown++;}});
+    frows.forEach(function(r){{var hit=r.textContent.toLowerCase().indexOf(q)>-1;r.hidden=!hit;if(hit)fshown++;}});
     none.hidden=shown>0;
-  });
-})();
+    if(q&&fshown&&!shown)det.open=true;
+  }}
+  input.addEventListener('input',run);
+  if(location.hash&&document.querySelector(location.hash+'.former-table tr, .former-table '+location.hash))det.open=true;
+}})();
 </script>
-""", active="lodges", description="A directory of the Lodges of Round Table.")
+""", active="lodges", description="A directory of the Lodges of Round Table, past and present.")
 
 # ---------------------------------------------------------------- History
 def ev(year, title, text, lodges="", confirm=False, kind="lodge"):
